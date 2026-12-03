@@ -1,0 +1,14 @@
+{
+  "name": "retropocket-relay",
+  "version": "1.0.0",
+  "description": "RetroPocket online play relay (rooms + friends)",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

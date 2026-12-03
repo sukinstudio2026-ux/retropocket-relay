@@ -1,0 +1,13 @@
+# ตั้งค่าให้ Render อ่านเอง (Blueprint) — สร้างเว็บเซอร์วิสฟรี เซิร์ฟเวอร์สิงคโปร์ (ใกล้ไทยสุด)
+services:
+  - type: web
+    name: retropocket-relay
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: "true"
+    startCommand: node relay.js
+    healthCheckPath: /
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
